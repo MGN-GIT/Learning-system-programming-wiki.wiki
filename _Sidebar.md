@@ -14,6 +14,15 @@
 - [SIMD and GPUs](Computer-Architecture-10-simd-gpu)
 - [Glossary and Summary](Computer-Architecture-11-glossary)
 
+## Hexagon ISA
+- [Hexagon Overview and Processor Properties](Hexagon-ISA-01-overview)
+- [ISA Fundamentals: Packets, Slots and Threads](Hexagon-ISA-02-fundamentals)
+- [Registers](Hexagon-ISA-03-registers)
+- [Instruction Encoding and Mnemonics](Hexagon-ISA-04-encoding)
+- [Data, Memory and Control Instructions](Hexagon-ISA-05-instructions)
+- [Floating Point, HVX and Alignment](Hexagon-ISA-06-hvx)
+- [Caches, MMU and Glossary](Hexagon-ISA-07-memory-system)
+
 ## Operating Systems
 - [Operating Systems Overview](Operating-Systems-01-overview)
 - [Processes](Operating-Systems-02-processes)

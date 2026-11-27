@@ -1,10 +1,14 @@
-# Computer Systems, C++ and LLVM Learning Wikis
+# Computer Systems, ISAs, C++ and LLVM Learning Wikis
 
-This wiki brings together five learning collections: computer organization and architecture, operating systems, C++ for LLVM development, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
+This wiki brings together six learning collections: computer organization and architecture, the Hexagon ISA, operating systems, C++ for LLVM development, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
 
 ## Computer Organization & Architecture
 
 Start with [Computer Architecture Overview](Computer-Architecture-01-overview). The chapters cover CPU and memory fundamentals, pipelining, branch prediction, instruction-level parallelism, memory ordering, caches, multicore systems, multithreading, and SIMD/GPU architectures.
+
+## Hexagon ISA
+
+Start with [Hexagon Overview](Hexagon-ISA-01-overview). The chapters cover the programmer model, packetized ISA fundamentals, registers, encoding, instructions, HVX, and the memory system.
 
 ## Operating Systems
 
