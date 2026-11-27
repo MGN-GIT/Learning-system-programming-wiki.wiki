@@ -27,6 +27,18 @@
 - [Kernel and System Calls](Operating-Systems-10-kernel)
 - [Interview Q&A and Glossary](Operating-Systems-11-interview-qa)
 
+## C++ for LLVM Development
+- [C++ for LLVM Development: Overview](Cpp-01-overview)
+- [C++ Basics](Cpp-02-basics)
+- [Classes and RAII](Cpp-03-classes)
+- [Ownership and Move Semantics](Cpp-04-ownership)
+- [Templates and Lambdas](Cpp-05-templates)
+- [LLVM Data Structures (ADT)](Cpp-06-adt)
+- [LLVM-Style RTTI: isa, cast, dyn_cast](Cpp-07-casting)
+- [Errors, Output and Assertions](Cpp-08-errors)
+- [Iterators and Ranges](Cpp-09-ranges)
+- [Building, Debugging and Exercises](Cpp-10-build-exercises)
+
 ## LLVM IR
 - [LLVM IR Overview](IR-01-overview)
 - [Structure: Modules, Functions, Blocks and Values](IR-02-structure)

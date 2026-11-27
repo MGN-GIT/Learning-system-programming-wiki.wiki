@@ -1,6 +1,6 @@
-# Computer Systems and LLVM Learning Wikis
+# Computer Systems, C++ and LLVM Learning Wikis
 
-This wiki brings together four learning collections: computer organization and architecture, operating systems, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
+This wiki brings together five learning collections: computer organization and architecture, operating systems, C++ for LLVM development, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
 
 ## Computer Organization & Architecture
 
@@ -9,6 +9,10 @@ Start with [Computer Architecture Overview](Computer-Architecture-01-overview). 
 ## Operating Systems
 
 Start with [Operating Systems Overview](Operating-Systems-01-overview). The chapters cover processes, threads, CPU scheduling, synchronization, deadlocks, memory and virtual memory, files and I/O, kernels, and interview questions.
+
+## C++ for LLVM Development
+
+Start with [C++ for LLVM Development Overview](Cpp-01-overview). The chapters introduce modern C++ and the LLVM coding patterns, data structures, casting, error handling, ranges, and build/debug exercises used when developing LLVM.
 
 ## LLVM IR
 
