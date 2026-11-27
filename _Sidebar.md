@@ -14,6 +14,19 @@
 - [SIMD and GPUs](Computer-Architecture-10-simd-gpu)
 - [Glossary and Summary](Computer-Architecture-11-glossary)
 
+## Operating Systems
+- [Operating Systems Overview](Operating-Systems-01-overview)
+- [Processes](Operating-Systems-02-processes)
+- [Threads](Operating-Systems-03-threads)
+- [CPU Scheduling](Operating-Systems-04-scheduling)
+- [Synchronization](Operating-Systems-05-synchronization)
+- [Deadlock](Operating-Systems-06-deadlock)
+- [Memory Management](Operating-Systems-07-memory)
+- [Virtual Memory](Operating-Systems-08-virtual-memory)
+- [Files, Storage and I/O](Operating-Systems-09-files-io)
+- [Kernel and System Calls](Operating-Systems-10-kernel)
+- [Interview Q&A and Glossary](Operating-Systems-11-interview-qa)
+
 ## LLVM IR
 - [LLVM IR Overview](IR-01-overview)
 - [Structure: Modules, Functions, Blocks and Values](IR-02-structure)

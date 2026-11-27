@@ -1,10 +1,14 @@
-# LLVM Learning Wikis
+# Computer Systems and LLVM Learning Wikis
 
-This wiki brings together three learning collections: computer organization and architecture, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
+This wiki brings together four learning collections: computer organization and architecture, operating systems, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
 
 ## Computer Organization & Architecture
 
 Start with [Computer Architecture Overview](Computer-Architecture-01-overview). The chapters cover CPU and memory fundamentals, pipelining, branch prediction, instruction-level parallelism, memory ordering, caches, multicore systems, multithreading, and SIMD/GPU architectures.
+
+## Operating Systems
+
+Start with [Operating Systems Overview](Operating-Systems-01-overview). The chapters cover processes, threads, CPU scheduling, synchronization, deadlocks, memory and virtual memory, files and I/O, kernels, and interview questions.
 
 ## LLVM IR
 
