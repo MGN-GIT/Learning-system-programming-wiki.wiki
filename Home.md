@@ -1,6 +1,10 @@
 # LLVM Learning Wikis
 
-This wiki brings together two learning collections: an introduction to LLVM IR and a set of in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
+This wiki brings together three learning collections: computer organization and architecture, an introduction to LLVM IR, and in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
+
+## Computer Organization & Architecture
+
+Start with [Computer Architecture Overview](Computer-Architecture-01-overview). The chapters cover CPU and memory fundamentals, pipelining, branch prediction, instruction-level parallelism, memory ordering, caches, multicore systems, multithreading, and SIMD/GPU architectures.
 
 ## LLVM IR
 
@@ -17,4 +21,4 @@ Start with [LLVM IR Overview](IR-01-overview). The remaining pages cover modules
 - [Scheduling Overview](Scheduling-01-overview)
 - [Hands-on Backend Assignments](Assignments-01-overview)
 
-Use the sidebar to browse the full page lists. Links between the source wikis have been redirected to their corresponding pages here.
+Use the sidebar to browse the full page lists. Cross-wiki links have been redirected to their corresponding pages here.

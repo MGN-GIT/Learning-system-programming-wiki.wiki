@@ -1,6 +1,19 @@
 ## Start here
 - [Home](Home)
 
+## Computer Organization & Architecture
+- [Computer Architecture Overview](Computer-Architecture-01-overview)
+- [Fundamentals: CPU, Memory and Instructions](Computer-Architecture-02-fundamentals)
+- [Pipelining](Computer-Architecture-03-pipelining)
+- [Branches and Remedies](Computer-Architecture-04-branches)
+- [Instruction-Level Parallelism](Computer-Architecture-05-ilp)
+- [Memory and Ordering](Computer-Architecture-06-memory-ordering)
+- [Caches and Coherence](Computer-Architecture-07-caches-coherence)
+- [Multicore](Computer-Architecture-08-multicore)
+- [Multithreading in Hardware](Computer-Architecture-09-multithreading)
+- [SIMD and GPUs](Computer-Architecture-10-simd-gpu)
+- [Glossary and Summary](Computer-Architecture-11-glossary)
+
 ## LLVM IR
 - [LLVM IR Overview](IR-01-overview)
 - [Structure: Modules, Functions, Blocks and Values](IR-02-structure)
