@@ -1,10 +1,10 @@
 # LLVM Learning Wikis
 
-This wiki combines the two learning collections from the source folders into one navigable set of pages. Page names are prefixed by topic so the original sections remain distinct.
+This wiki brings together two learning collections: an introduction to LLVM IR and a set of in-depth LLVM backend guides. Topic prefixes keep the original collections distinct while allowing the pages to live in one GitHub Wiki.
 
 ## LLVM IR
 
-Start with [LLVM IR Overview](IR-01-overview), then continue through the IR structure, types, instructions, control flow, SSA, analysis, passes, and tooling pages.
+Start with [LLVM IR Overview](IR-01-overview). The remaining pages cover modules and types, instructions, memory, control flow, SSA, program analysis, passes, and tooling.
 
 ## LLVM Backend
 
@@ -17,4 +17,4 @@ Start with [LLVM IR Overview](IR-01-overview), then continue through the IR stru
 - [Scheduling Overview](Scheduling-01-overview)
 - [Hands-on Backend Assignments](Assignments-01-overview)
 
-Use the sidebar to browse each collection.
+Use the sidebar to browse the full page lists. Links between the source wikis have been redirected to their corresponding pages here.
